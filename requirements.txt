@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+yfinance
+vaderSentiment
+requests
+pandas
+numpy
